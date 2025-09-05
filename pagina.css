@@ -1,0 +1,71 @@
+
+body{
+    background-image: url('/home/administrator/site/fundo.jpg');
+    background-repeat: no-repeat;
+    background-size: 100% 350px;
+}
+.ParteDeCima{
+    text-align: center;
+}
+.ParteDeCima img{
+    width: 500px;
+}
+.Icones img{
+    width: 80px;
+    height: 80px;
+    margin-right: 20px;
+    margin-top:50px;
+    margin-bottom:50px;
+}
+.Icones{
+    text-align: center;
+}
+.Butoes button{
+   background-color: bisque;
+   width: 500px;
+   height: 50px;
+   margin-right: 100px;
+}
+.Butoes{
+    text-align: center;
+}
+.Fotos1 img{
+    width: 1000px;
+    height: auto;
+}
+.Fotos1{
+    text-align: center;
+}
+.Fotos2 img{
+    width: 500px;
+    height: auto;
+}
+.Fotos2{
+    text-align: center;
+}
+.Fotos3 img{
+    width: 28%;
+    height: auto;
+}
+.Fotos3{
+    text-align: center;
+}
+
+.contato{
+    text-align: center;
+}
+.endereco{
+    text-align: center;
+}
+.horario{
+    text-align: center;
+}
+.footer{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.final{
+    text-align: center;
+    margin-top:50px;
+}
